@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <title>Side Bar</title>
+</head>
+
+<body class="bg-gray-100 p-4">
+
+<div class="flex justify-end">
+  <label for="sidebar-toggle" class="text-3xl cursor-pointer">☰</label>
+</div>
+
+<input type="checkbox" id="sidebar-toggle" class="hidden peer" />
+
+<div class="fixed top-0 left-0 h-full w-64 bg-white shadow-lg p-6 
+            -translate-x-full transition-all duration-300 
+            peer-checked:translate-x-0">
+
+  <div class="flex justify-between items-center">
+    <h2 class="text-xl font-bold">SIDE-BAR</h2>
+
+    <label for="sidebar-toggle" class="text-red-600 text-xl cursor-pointer">✕</label>
+  </div>
+
+  <ul class="mt-8 space-y-4 text-gray-700">
+    <li>Home</li>
+    <li>About</li>
+    <li>Projects</li>
+    <li>Contact</li>
+  </ul>
+
+  <div class="absolute bottom-6 flex space-x-4 text-gray-500 text-xl">
+    <span>🌐</span>
+    <span>🐦</span>
+    <span>📘</span>
+    <span>💙</span>
+  </div>
+
+</div>
+
+</body>
+</html>
